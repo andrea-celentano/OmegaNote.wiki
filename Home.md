@@ -1,0 +1,1 @@
+21/03/2016 Need to recheck case-1 fit (P*A1, nominal Regge). Probably the error comes from alpha=0.5 instead of alpha0=0.47  
